@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>SupermarketCooperativeSystem</RootNamespace>
+    <MyType>Empty</MyType>
+    <StartupObject>SupermarketCooperativeSystem.Program</StartupObject>
+    <OptionStrict>On</OptionStrict>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="LoginForm.vb" SubType="Form" />
+    <Compile Update="DashboardForm.vb" SubType="Form" />
+    <Compile Update="BillingForm.vb" SubType="Form" />
+    <Compile Update="LoanForm.vb" SubType="Form" />
+  </ItemGroup>
+</Project>
